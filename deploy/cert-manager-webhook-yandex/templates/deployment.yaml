@@ -43,7 +43,7 @@ spec:
             capabilities:
               drop:
                 - ALL
-            #runAsNonRoot: true
+            runAsNonRoot: true
           ports:
             - name: https
               containerPort: 443
