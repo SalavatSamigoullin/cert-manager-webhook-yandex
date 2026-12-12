@@ -1,3 +1,4 @@
+replicaCount: 1
 groupName: acme.cloud.yandex.com
 certManager:
     # must be identical to cert-manager.serviceAccount.name
